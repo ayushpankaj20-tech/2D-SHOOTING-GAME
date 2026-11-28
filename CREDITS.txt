@@ -1,0 +1,26 @@
+ART CREDITS (keep this list up to date; show in the game's Credits screen)
+
+Player, officer and brute zombie sprites - "Top Down Basic Set" by tokka (tokka.itch.io) - free & commercial use allowed
+Zombie sprite - "Top Down Animated Zombie Set" by Riley Gombart (opengameart.org) - OGA-BY 3.0, credit required: "Zombie Sprite by Riley Gombart"
+Runner zombie - "Animated Top Down Zombie" (opengameart.org) - CC0
+Alien bugs - "Top-down Alien Bug Sprites" by W_K_Studio (whiteknightstudios.itch.io) - CC0
+
+LEVEL ART
+Small props (campfire, tents, logs, crate, boulders, stones, grass, shrubs) and mud ground - by CodeSpree, CC BY-SA 4.0,
+  from "Top-down Tiled RPG Assets" https://codespree.itch.io/top-down-tiled-rpg-assets
+  and "Seamless 64px RPG Tiles" https://codespree.itch.io/seamless-rpg-tiles
+Ground tiles, rocks, barrels, tires, logs, stumps - "Free Battle Location Top Down 2D Tileset" by CraftPix.net (craftpix.net/file-licenses)
+Trees and bushes - "Top down foliage collection", Warlock's Gauntlet artists: rAum, jackFlower, DrZoliparia, Neil2D (CC-BY 3.0)
+Trees with shadow - "Trees Top-down fake shadow" by Prime_8 (opengameart.org) - CC0
+Cars - "Free Top Down Car Sprites" by Unlucky Studio (sujit1717, opengameart.org) - CC0
+
+MUSIC
+Music by Tanner Helland - https://tannerhelland.com/music (https://github.com/tannerhelland/free-music)
+License: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Tracks: Dark Knight (main menu), Defiance (Level 1), Retribution (Level 2), Deeper (Level 3),
+        King of the Desert (Level 4), Assault on Mist Castle (Level 5)
+Changes: volume normalized and re-encoded to MP3.
+
+SOUND EFFECTS
+All gun, reload, explosion, zombie, boss and wave sounds are original, generated for this game (no samples used).
+Upgrade pick sound - "Interface Sounds" by Kenney (kenney.nl) - CC0
