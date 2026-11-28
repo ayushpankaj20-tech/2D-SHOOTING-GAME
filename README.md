@@ -2,7 +2,7 @@
 
 **Can you escape all seasons' waves?**
 
-A top-down 2D zombie shooter made in **Unity 6** (6000.6.8f1, URP 2D) for **Windows, Web and Android**: keyboard and mouse, gamepad, or touch controls.
+A top-down 2D zombie shooter made in **Unity 6** (6000.6.11f1, URP 2D) for **Windows, Web and Android**: keyboard and mouse, gamepad, or touch controls.
 
 Made by **Ayush Pankaj** · [GitHub](https://github.com/ayushpankaj20-tech)
 

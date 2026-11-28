@@ -1,0 +1,1 @@
+D:\UNITY N GERNE\2D S GAME\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\6v45334f\obj\arm64-v8a
