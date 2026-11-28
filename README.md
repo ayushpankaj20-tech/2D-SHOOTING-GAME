@@ -6,6 +6,8 @@ A top-down 2D zombie shooter made in **Unity 6** (6000.6.11f1, URP 2D) for **Win
 
 Made by **Ayush Pankaj** · [GitHub](https://github.com/ayushpankaj20-tech)
 
+Play In Browser - (https://ayushpankaj20-tech.itch.io/combat-shooting-a-2d-game) - LINK.
+
 ![Main menu](Screenshots/menu_main.png)
 
 ---
